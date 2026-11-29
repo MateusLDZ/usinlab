@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#F4F6FC">
   <meta name="description" content="Encontre os produtos UsinLab na Shopee e no Mercado Livre.">
   <title>UsinLab | Onde comprar</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <style>
     :root {
       color-scheme: light;
@@ -18,13 +19,17 @@
     *,*::before,*::after{box-sizing:border-box}
     body{margin:0;min-width:280px;background:var(--paper);color:var(--navy)}
     .shell{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding: max(26px,env(safe-area-inset-top)) 24px max(24px,env(safe-area-inset-bottom));}
-    main{width:100%;max-width:420px;margin:auto 0;padding:40px 0 48px;}
-    .brand{display:flex;align-items:center;justify-content:center;margin:0 auto 14px;width:100%;}
-    .brand-logo{display:block;width: min(220px, 76%);height:88px;object-fit:contain;object-position:center;}
-    .intro{margin:43px 0 25px;text-align:center;}
+    main{width:100%;max-width:460px;margin:auto 0;padding:32px 0 38px;}
+    .brand{display:flex;align-items:center;justify-content:center;margin:0 auto 8px;width:100%;}
+    .brand-logo{display:block;width:min(340px, 94%);height:136px;object-fit:contain;object-position:center;}
+    .intro{margin:22px 0 26px;text-align:center;}
     h1{font-size:clamp(28px,7vw,34px);letter-spacing:-1.35px;line-height:1.12;margin:0 0 12px;font-weight:720;}
-    .intro p{margin:0 auto;max-width:310px;font-size:14px;line-height:1.65;color:var(--ink-muted);}
-    .stores{display:grid;gap:12px;}
+    .intro p{margin:0 auto;max-width:none;font-size:clamp(9px,3.25vw,14px);line-height:1.65;color:var(--ink-muted);white-space:nowrap;letter-spacing:-.15px;}
+    .stores{position:relative;isolation:isolate;display:grid;gap:12px;padding:14px;border:1px solid #D6DFF7;border-radius:24px;background:linear-gradient(145deg,#E6EDFF 0%,#EDF1FC 56%,#F4F6FC 100%);box-shadow:0 12px 32px #121c3207;}
+    /* Geometria discreta inspirada nas arestas da marca. */
+    .stores::before,.stores::after{content:"";position:absolute;z-index:-1;pointer-events:none;width:70px;height:70px;}
+    .stores::before{top:0;right:0;background:#1648ed13;clip-path:polygon(20% 0,100% 0,100% 80%);border-top-right-radius:23px;}
+    .stores::after{bottom:0;left:0;background:#1648ed0e;clip-path:polygon(0 20%,80% 100%,0 100%);border-bottom-left-radius:23px;}
     .store{display:flex;align-items:center;gap:14px;min-height:84px;padding:17px 16px;border:1px solid var(--line);border-radius:16px;background:var(--white);color:var(--navy);text-decoration:none;transition:border-color .18s,transform .18s,box-shadow .18s,background .18s;box-shadow:0 2px 4px #121c3204;}
     .store-icon{display:grid;place-items:center;width:47px;height:47px;flex:none;border-radius:12px;color:var(--blue);background:#EDF1FF;}
     .store-icon svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;}
@@ -42,11 +47,12 @@
     .store:active{transform:scale(.985)}
     .note{display:flex;justify-content:center;align-items:center;gap:7px;margin:22px 0 0;font-size:11px;line-height:1.5;color:var(--ink-muted);text-align:center;}
     .note svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none;}
-    footer{width:100%;max-width:420px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;color:var(--ink-muted);font-size:11px;}
+    footer{width:100%;max-width:460px;border-top:1px solid var(--line);display:flex;justify-content:center;align-items:center;gap:12px;padding-top:12px;color:var(--ink-muted);font-size:11px;}
     .social{display:inline-flex;align-items:center;gap:6px;color:var(--ink-muted);text-decoration:none;font-weight:550;min-height:32px;}
     .social svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;}
-    @media(min-width:600px){.shell{padding:40px 28px 30px}main{padding:62px 0}.intro{margin-top:52px}.store{padding:18px 20px}}
-    @media(max-width:350px){.shell{padding-left:16px;padding-right:16px}.store{gap:10px;padding:14px 12px}.store-icon{width:40px;height:40px}.brand-logo{height:76px}}
+    @media(min-width:600px){.shell{padding:40px 28px 30px}main{padding:42px 0}.intro{margin-top:24px}.brand-logo{height:150px;width:min(370px,94%)}.stores{padding:18px}.store{padding:18px 20px}}
+    @media(max-width:350px){.shell{padding-left:16px;padding-right:16px}.store{gap:10px;padding:14px 12px}.store-icon{width:40px;height:40px}.brand-logo{height:118px}.stores{padding:10px;gap:10px}}
+    @media(max-width:300px){.intro p{white-space:normal;font-size:11px}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
   </style>
 </head>
@@ -81,7 +87,6 @@
       <p class="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Compra e pagamento no marketplace escolhido.</p>
     </main>
     <footer>
-      <span>© UsinLab</span>
       <a class="social" href="https://www.instagram.com/usin.lab/" aria-label="UsinLab no Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>@usin.lab</a>
     </footer>
   </div>
