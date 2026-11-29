@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F4F6FC">
+  <meta name="description" content="Encontre os produtos UsinLab na Shopee e no Mercado Livre.">
+  <title>UsinLab | Onde comprar</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy:#121C32; --paper:#F4F6FC; --blue:#1648ED;
+      --ink-muted:#58647B; --line:#DFE4EF; --white:#fff;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-synthesis:none; text-rendering:optimizeLegibility;
+      -webkit-font-smoothing:antialiased;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;min-width:280px;background:var(--paper);color:var(--navy)}
+    .shell{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;padding: max(26px,env(safe-area-inset-top)) 24px max(24px,env(safe-area-inset-bottom));}
+    main{width:100%;max-width:420px;margin:auto 0;padding:40px 0 48px;}
+    .brand{display:flex;align-items:center;justify-content:center;margin:0 auto 14px;width:100%;}
+    .brand-logo{display:block;width: min(220px, 76%);height:88px;object-fit:contain;object-position:center;}
+    .intro{margin:43px 0 25px;text-align:center;}
+    h1{font-size:clamp(28px,7vw,34px);letter-spacing:-1.35px;line-height:1.12;margin:0 0 12px;font-weight:720;}
+    .intro p{margin:0 auto;max-width:310px;font-size:14px;line-height:1.65;color:var(--ink-muted);}
+    .stores{display:grid;gap:12px;}
+    .store{display:flex;align-items:center;gap:14px;min-height:84px;padding:17px 16px;border:1px solid var(--line);border-radius:16px;background:var(--white);color:var(--navy);text-decoration:none;transition:border-color .18s,transform .18s,box-shadow .18s,background .18s;box-shadow:0 2px 4px #121c3204;}
+    .store-icon{display:grid;place-items:center;width:47px;height:47px;flex:none;border-radius:12px;color:var(--blue);background:#EDF1FF;}
+    .store-icon svg{width:29px;height:29px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;}
+    .store-text{flex:1;min-width:0;}
+    .store-name{display:block;font-size:17px;line-height:1.3;letter-spacing:-.3px;font-weight:700;}
+    .store-desc{display:block;font-size:12px;line-height:1.4;color:var(--ink-muted);margin-top:4px;}
+    .arrow{display:grid;place-items:center;width:31px;height:31px;border-radius:50%;color:var(--blue);flex:none;}
+    .arrow svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round;}
+    .store.primary{background:var(--blue);border-color:var(--blue);color:var(--white);box-shadow:0 4px 12px #1648ed1c;}
+    .store.primary .store-icon{background:#ffffff1c;color:white;}
+    .store.primary .store-desc{color:#E1E8FF;}
+    .store.primary .arrow{color:white;}
+    .store:focus-visible,.social:focus-visible{outline:3px solid var(--blue);outline-offset:4px;}
+    @media(hover:hover){.store:hover{transform:translateY(-2px);border-color:#1648ed80;box-shadow:0 8px 18px #121c320c}.store.primary:hover{background:#123ed2;border-color:#123ed2;box-shadow:0 8px 18px #1648ed25}.social:hover{color:var(--blue)}}
+    .store:active{transform:scale(.985)}
+    .note{display:flex;justify-content:center;align-items:center;gap:7px;margin:22px 0 0;font-size:11px;line-height:1.5;color:var(--ink-muted);text-align:center;}
+    .note svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none;}
+    footer{width:100%;max-width:420px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;color:var(--ink-muted);font-size:11px;}
+    .social{display:inline-flex;align-items:center;gap:6px;color:var(--ink-muted);text-decoration:none;font-weight:550;min-height:32px;}
+    .social svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.6;}
+    @media(min-width:600px){.shell{padding:40px 28px 30px}main{padding:62px 0}.intro{margin-top:52px}.store{padding:18px 20px}}
+    @media(max-width:350px){.shell{padding-left:16px;padding-right:16px}.store{gap:10px;padding:14px 12px}.store-icon{width:40px;height:40px}.brand-logo{height:76px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <main>
+      <div class="brand">
+        <!-- Coloque logo.webp na mesma pasta deste HTML. Use a versão horizontal da marca para fundo claro, preferencialmente transparente. -->
+        <img class="brand-logo" src="./logo.webp" alt="UsinLab" loading="eager" decoding="async" fetchpriority="high">
+      </div>
+      <section class="intro" aria-labelledby="heading">
+        <h1 id="heading">Escolha onde comprar.</h1>
+        <p>Encontre nossos produtos na sua plataforma favorita.</p>
+      </section>
+      <nav class="stores" aria-label="Marketplaces">
+        <!-- EDITE OS DOIS HREFs ABAIXO: substitua as páginas iniciais pelos links oficiais das lojas UsinLab antes de publicar. -->
+        <a class="store primary" href="https://shopee.com.br/" aria-label="Comprar na Shopee">
+          <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 9h22l1.5 20H3.5L5 9Z" stroke-width="1.8"/><path d="M11 9V6a5 5 0 0 1 10 0v3" stroke-width="1.8"/><path d="M20.2 15.1c-1.1-1-2.5-1.5-4.1-1.5-2.4 0-4 1.2-4 3 0 4.1 8.1 2.1 8.1 6.2 0 1.9-1.8 3.2-4.3 3.2-1.8 0-3.4-.7-4.7-1.9" stroke-width="1.8"/></svg></span>
+          <span class="store-text"><span class="store-name">Shopee</span><span class="store-desc">Acessar nossa loja</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+        <a class="store" href="https://www.mercadolivre.com.br/" aria-label="Comprar no Mercado Livre">
+          <span class="store-icon" aria-hidden="true"><svg viewBox="0 0 40 32" style="width:35px;height:30px" aria-hidden="true">
+            <ellipse cx="20" cy="16" rx="18.5" ry="12.2" stroke-width="1.65"/>
+            <path d="M4 13.1 10.4 14.9l5.6-5.2c1.4-1.2 3.5-1.7 5.1-.8l2.3 1.2 4.5 1.8 7-2.1M4.2 20l6.5-1.8 2.3 2M35.8 17.5l-7.4 2.8M15.7 10.1l-3.1 3.1c-.9 1-.2 2.2 1.2 2.3 2 .1 3.3-1.5 4.7-2.4l1.8-.7 8.3 7.3c1.5 1.4-.3 3.3-1.8 2.3l-3.4-2.8m3.4 2.8c.6 1.6-1 2.7-2.3 1.8l-3.1-2.4m3.1 2.4c-.1 1.5-1.8 2-3 1.2l-2-1.6m2 1.6c-.3 1.1-1.6 1.7-2.7 1l-1.7-1.1" stroke-width="1.25"/>
+            <path d="M11.3 18.3c-.7-.6-1.5-.4-2 .3l-.7.9c-.8 1.1.5 2.4 1.6 1.8l1.7-1.7c.5-.6.2-1-.6-1.3Zm1.9 1.1c-.6-.5-1.3-.4-1.8.2l-1.5 1.8c-.9 1.2.6 2.6 1.7 1.8l2.1-2.2c.5-.6.2-1.2-.5-1.6Zm2.2 1.4c-.6-.5-1.4-.4-1.9.2l-1.7 2c-.7 1 .7 2.4 1.7 1.7l2.1-2c.6-.6.5-1.4-.2-1.9Zm2.1 1.9c-.6-.5-1.2-.4-1.8.2l-1.3 1.5c-.6.8.5 2 1.4 1.5l1.8-1.5c.6-.5.6-1.2-.1-1.7Z" stroke-width="1.1" fill="#EDF1FF"/>
+          </svg></span>
+          <span class="store-text"><span class="store-name">Mercado Livre</span><span class="store-desc">Acessar nossa loja</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </nav>
+      <p class="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>Compra e pagamento no marketplace escolhido.</p>
+    </main>
+    <footer>
+      <span>© UsinLab</span>
+      <a class="social" href="https://www.instagram.com/usin.lab/" aria-label="UsinLab no Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>@usin.lab</a>
+    </footer>
+  </div>
+</body>
+</html>
